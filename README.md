@@ -6,17 +6,11 @@
 
 #
 
-<p align="center">Olá, eu me chamo Otávio e sou do interior de Sergipe. Comecei a estudar Java há um tempo e estou sempre buscando aprender coisas novas e me aprofundar na linguagem. Não pretendo parar por aí: em breve quero explorar outras linguagens para me tornar cada vez mais ativo no mercado e, assim, iniciar minha jornada nessa área que tanto amo.
+<p align="center">Hello, my name is Otávio and I'm from the countryside of Sergipe, Brazil. I started studying Java a while ago, and I'm always looking to learn new things and dive deeper into the language. I don't plan to stop there: soon I want to explore other languages so I can become more competitive in the job market and begin my journey in this field that I love so much.
   
 #
 
 <img align="right" alt="" height="190px" src="./scr/start.gif">
-
-<h3 align="left">Connection!</h3>
-
-<!--[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:user)-->
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/otávio-santos-lisboa-695604447)
-<!--[![Instagram](https://img.shields.io/badge/-Instagram-000?style=for-the-badge&logo=instagram&logoColor=FF00F6&color:FFF)](user)-->
 
 
 <h3 align="left">My Stack ~</h3>
