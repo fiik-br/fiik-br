@@ -12,14 +12,6 @@
 
 <img align="right" alt="" height="190px" src="./scr/start.gif">
 
-
-<h3 align="left">My Stack ~</h3>
-
-<div align="left">
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="25" alt="java logo"  />
-</div>
-
 #
 
 <h3 align="left">GitHub Stats</h3>
